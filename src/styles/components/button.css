@@ -16,4 +16,10 @@
     &:active{
         scale: 1.05;
     }
+
+
+}
+
+.button-wrapper{
+    display: inline-flex;
 }
